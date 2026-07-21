@@ -1,0 +1,65 @@
+Lesson 11 Exercise Steps
+main.py
+
+##################
+#   Exercise 1   #
+##################
+
+Set up for the player to search
+
+1. In main.py, create a new function called search(). Inside of the function, use the pass statement for now, as we will add more code to it later on.
+
+2. In main.py, inside of the while loop and chained conditional statement, create another elif-statement for if the chosen action is “search”.
+   -> Then, inside of that elif-statement, use a print() statement that tells the player “You searched the room” and call the search() function.
+
+##################
+#   Exercise 2   #
+##################
+
+Create the logic for luck
+
+1. In main.py, at the top of the page, import the random module.
+  -> Then, inside of the search() function, delete “pass” and replace it with a variable called luck.
+  -> luck will be equal to the random.randint() function with arguments of 0 and 6.
+
+2. In main.py, inside of the search() function and under the luck variable, create an if-statement for if luck equals 0. 
+   -> Inside of that, print that the player was injured by a trap and decrement the player dictionary’s “health” value by 1.
+
+3. In main.py, create an elif-statement for if luck equals another integer, and inside of that print that they found some gold.
+   -> Finally, create an else-statement that tells the player that they didn’t find anything.
+
+##################
+#   Exercise 3   #
+##################
+
+Allow the player to collect gold
+
+1. In main.py, create a new function called get_loot(). 
+   -> Inside of the function, create a luck variable and set it to obtain a random value between 0 and 3.
+
+2. In main.py, inside of get_loot() and under the luck variable, create an if-statement for if luck equals 0.
+   -> Then, create a loot variable that randomly selects a value between 0 and 1000, print an f-string that tells the player how much loot they’ve earned.
+
+3. In main.py, inside get_loot() and inside the if-statement, increment the gold value in the player dictionary by the loot variable.
+   -> In main.py, inside of the search() function and the elif-statement that tells the player they found gold, replace the print statement with get_loot().
+
+##################
+#   Exercise 4   #
+##################
+
+Find healing potions
+
+1. In main.py, inside of get_loot(), attach an else-statement to the current if-statement.
+   -> Inside of the else-statement, print that the player found a healing potion and increment the “Potions” value by 1 from the player dictionary.
+
+#################
+#     Bonus     #
+#################
+
+Implement some player stats when they exit the game
+
+1. In main.py, above the while loop, create a variable called rooms and set it to 0.
+   -> Then, inside of the while loop, increment the rooms variable by 1.
+
+2. In main.py, under the while loop, print an f-string that tells the player how many rooms they’ve been through.
+  -> Then, print an f-string that shows the player how much gold they’ve earned. This uses the “gold” key from the player dictionary.

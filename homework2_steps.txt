@@ -1,0 +1,10 @@
+Lesson 11 Homework 2 Assignment
+main.py
+
+##############
+#   Step 1   #
+##############
+
+Create an elif-statement inside of the current game conditional statement. This elif should be for if the player selects "heal".
+
+Inside of that elif-statement, call the heal() function.

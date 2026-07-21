@@ -1,0 +1,25 @@
+Lesson 11 Homework 1 Steps
+main.py
+
+##############
+#   Step 1   #
+##############
+
+Create a new function called heal()
+
+##############
+#   Step 2   #
+##############
+
+Inside of the heal() function, create an if-statement that determines how many potions the player has.
+
+If the "potions" value in the player dictionary is greater than zero, then decrement the "potions" value by 1.
+
+Under that, increment the player's health value in the player dictionary by 1.
+
+##############
+#   Step 3   #
+##############
+
+Create an else-statement that is attached to the previous if-statement that prints a message to the player, such as:
+    -> "You've run out of potions"
